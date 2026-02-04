@@ -19,3 +19,4 @@ This project analyzes a retail sales dataset to extract business insights using 
 ## Key Insights
 - East region has the highest sales
 - Technology category generates the highest profit
+![Power BI Dashboard](dashboard.png)
